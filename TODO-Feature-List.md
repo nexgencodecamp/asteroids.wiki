@@ -2,6 +2,16 @@
 ### Summary
 1. Hyperspace
 2. Player death
+3. Add drag to the ship
+4. Smaller asteroids move faster
+5. Smaller asteroids are worth more points
+6. Big saucer
+7. Small saucer
+8. 40,000 Points
+9. New level
+10. Lives
+11. Max Score
+12. Lurking Strategy
 
 ### Hyperspace
 The player can also send the ship into hyperspace, causing it to disappear and reappear in a random location on the screen, at the risk of self-destructing or appearing on top of an asteroid
